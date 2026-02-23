@@ -1,0 +1,59 @@
+.ui-input { width: 100%; max-width: 420px; }
+.ui-input__label { display: block; margin: 0 0 6px; color: var(--muted); font-size: 13px; }
+
+.ui-input__field {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 10px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.ui-input__field:focus-within {
+  border-color: var(--focus);
+  box-shadow: 0 0 0 3px var(--focus);
+}
+
+.ui-input__field--error {
+  border-color: rgba(239,68,68,.7);
+}
+
+.ui-input__field--disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.ui-input__native {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.ui-input__actions { display: flex; gap: 4px; }
+.ui-input__iconbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,.03);
+  color: var(--text);
+  cursor: pointer;
+}
+.ui-input__iconbtn:hover { background: rgba(255,255,255,.06); }
+.ui-input__iconbtn:active { transform: translateY(1px); }
+
+.ui-input__meta {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.ui-input__meta--error { color: var(--error); }

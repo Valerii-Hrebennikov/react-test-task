@@ -1,0 +1,66 @@
+.ui-toast__viewport {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.ui-toast {
+  width: 340px;
+  max-width: calc(100vw - 32px);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+
+  display: grid;
+  grid-template-columns: 6px 1fr;
+
+  pointer-events: auto;
+
+  transform: translateX(20px);
+  opacity: 0;
+  transition: transform 220ms ease, opacity 220ms ease;
+}
+
+.ui-toast--open {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.ui-toast--closed {
+  transform: translateX(20px);
+  opacity: 0;
+}
+
+.ui-toast__bar { background: var(--info); }
+.ui-toast--success .ui-toast__bar { background: var(--success); }
+.ui-toast--error .ui-toast__bar { background: var(--error); }
+.ui-toast--warning .ui-toast__bar { background: var(--warning); }
+.ui-toast--info .ui-toast__bar { background: var(--info); }
+
+.ui-toast__content { padding: 12px 12px 12px 12px; }
+.ui-toast__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.ui-toast__title { font-weight: 600; font-size: 13px; color: var(--text); }
+.ui-toast__message { font-size: 13px; color: var(--muted); line-height: 1.35; }
+
+.ui-toast__close {
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,.03);
+  color: var(--text);
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.ui-toast__close:hover { background: rgba(255,255,255,.06); }
+.ui-toast__close:active { transform: translateY(1px); }
